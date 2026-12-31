@@ -51,7 +51,7 @@ export default function RootLayout({
           {children}
           <footer className="flex flex-col items-start gap-2 px-2 sm:flex-row sm:items-center sm:justify-between">
             <div className="text-sm text-muted-foreground">
-              Maintained by the <Link href='https://subrosa.ai' className="underline" target="_blank" rel="noopener">Subrosa.ai</Link> team
+              Maintained by the <Link href='https://subrosa.ai' className="underline" target="_blank" rel="noopener">subrosa.ai</Link> team
               {" · "}
               &copy; 2024&ndash;<CopyrightYear buildYear={new Date().getFullYear()} />
             </div>
