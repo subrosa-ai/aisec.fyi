@@ -161,6 +161,14 @@ export const regions = [
     value: "Norway",
     label: "🇳🇴 Norway",
   },
+  {
+    value: "Switzerland",
+    label: "🇨🇭 Switzerland",
+  },
+  {
+    value: "Uzbekistan",
+    label: "🇺🇿 Uzbekistan",
+  },
 ]
 
 export const serverity = [
