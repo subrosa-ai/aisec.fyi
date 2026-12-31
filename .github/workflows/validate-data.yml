@@ -5,11 +5,13 @@ on:
     paths:
       - "src/data/**"
       - "scripts/validate-data.mjs"
+      - ".github/workflows/validate-data.yml"
   push:
     branches: [master]
     paths:
       - "src/data/**"
       - "scripts/validate-data.mjs"
+      - ".github/workflows/validate-data.yml"
 
 permissions:
   contents: read

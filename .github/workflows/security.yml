@@ -6,12 +6,14 @@ on:
       - "package.json"
       - "bun.lock"
       - "public/.well-known/security.txt"
+      - ".github/workflows/security.yml"
   push:
     branches: [master]
     paths:
       - "package.json"
       - "bun.lock"
       - "public/.well-known/security.txt"
+      - ".github/workflows/security.yml"
   # Advisories get published against versions already in the lockfile, and
   # security.txt expires on a date, so both can go bad without a commit.
   schedule:
