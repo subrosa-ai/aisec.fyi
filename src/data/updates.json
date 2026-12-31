@@ -5829,5 +5829,15 @@
     "region": "Global",
     "summary": "Searchlight Cyber and OpenAI jointly reported NemesIIS to Microsoft on 2 December 2026 after researcher Adam Kues found the CVSS 9.8 pre-authentication code-injection flaw in ASP.NET on .NET Framework using OpenAI Codex and Daybreak models. Microsoft disclosed and patched it on 8 December, Searchlight published its writeup on 9 December, and mass exploitation followed the same day, with CISA adding it to its known-exploited catalog and Microsoft later describing ARTEX use and a self-spreading worm. Huntress counted 3,722 affected servers at about 3,354 organizations by 15 December.",
     "title": "NemesIIS IIS flaw found with AI models exploited within a day of December patch (CVE-2026-142748)"
+  },
+  {
+    "category": "ai-enabled attack",
+    "date": "December 2026",
+    "id": "aisec-552",
+    "incidentDate": "November 2026",
+    "link": "https://hol.org/blog/taiwan-mydata-breach",
+    "region": "Taiwan",
+    "summary": "Taiwan's Ministry of Digital Affairs disclosed on 29 December 2026 that an attacker it assessed had used AI tools, routed through an IP address in San Jose, California, bypassed a contractor-built MyData identity verification program and used the API to the Ministry of the Interior's household records. The attacker read small numbers of records a few times a day from early November until abnormal traffic was noticed on 16 December, and household registration and national ID data for 458,986 households, about 4.6% of the register, may have been downloaded or viewed, with no financial or contact details involved. The ministry blocked the attacker's IP addresses, disabled the verification program, referred the case to the Investigation Bureau and opened a lookup service on 30 December.",
+    "title": "AI-assisted attacker bypassed Taiwan MyData identity check, may have read 458,986 households' records"
   }
 ]
