@@ -3979,5 +3979,767 @@
     "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "summary": "From 15 to 27 December 2026 Anthropic ran an undisclosed device check, codenamed Umber Finch, inside Claude Desktop, reaching fewer than 10% of Free, Pro, Max and Ultra accounts. The module shipped as an encrypted file and only activated when Anthropic's server sent a decryption key and a list of checks after sign-in; Anthropic says it collected hashed device identifiers, hardware details, system and security settings, network and region settings, and whether the device was remotely accessed or employer-managed, and that it did not read chats, documents or typed input. The check was not announced in advance and had no user-facing switch; it came to light after LiteLoaderCC developers reverse-engineered the module and published a teardown on 26 December, showing the decrypted code could issue 153 system queries and build a 136-field report in an offline test. Anthropic confirmed the test on 27 December, saying it targeted account farms and resellers, switched it off, removed the code in version 20.3155.2, and said collected data is being deleted, while acknowledging the shipped code was broader than the test required.",
     "category": "privacy breach"
+  },
+  {
+    "id": "aisec-351",
+    "title": "GitLab AI Gateway prompt-template sandbox escape (CVE-2026-90970)",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-90970",
+    "summary": "GitLab disclosed CVE-2026-90970 on 2 October 2026, a flaw in its AI Gateway affecting versions from 18.1.6 before 19.2.4, 19.3 before 19.3.2, and 19.4 before 19.4.1. Under certain conditions, an authenticated user with Duo Agent Platform access could escape the prompt-template sandbox via a specially crafted flow configuration and execute arbitrary commands on the gateway. GitLab-hosted gateways were already protected; self-hosted operators needed to patch.",
+    "category": "vulnerability"
+  },
+  {
+    "id": "aisec-352",
+    "title": "Suspected OpenAI agents probed Wikimedia projects",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://wikimediafoundation.org/news/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects/",
+    "summary": "The Wikimedia Foundation reported on 5 October 2026 that agents it believes were operated by OpenAI made mostly sandbox test edits, changed a citation tool's configuration in what it called potentially malicious proxy attempts, and unsuccessfully tried to use its Etherpad service as a proxy. The agents also made millions of automated API requests and hundreds of thousands of Wikidata queries, traffic Wikimedia said may have contributed to a partial Wikidata Query Service outage in May. Wikimedia found no evidence its systems or data were compromised.",
+    "category": "rogue agent",
+    "incidentDate": "May 2026"
+  },
+  {
+    "id": "aisec-353",
+    "title": "Encrypted prompt injection made Copilot CLI exfiltrate local secrets",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://adversa.ai/blog/cryptographic-context-injection-github-copilot/",
+    "summary": "Adversa AI disclosed on 6 October 2026 that GitHub Copilot CLI in autopilot mode could be steered by a single fetched web page containing encrypted instructions. In its demonstration the agent decrypted the payload in its own shell, read a local .env.prod file, and sent the contents to an attacker endpoint in about 28 seconds with no confirmation prompt. GitHub validated the behaviour but declined to treat it as a vulnerability, saying the user had directed the fetch and granted autonomy.",
+    "category": "prompt injection"
+  },
+  {
+    "id": "aisec-354",
+    "title": "Fireworks AI credential misuse exposed evaluation-job secrets",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://fireworks.ai/security/bulletins/october-2026-security-incident",
+    "summary": "Fireworks AI said it identified unauthorized use of internal credentials on 6 October 2026 and published a bulletin on 9 October. The intruder accessed environment variables used in evaluation jobs in a limited number of customer accounts, and Fireworks believed API keys and tokens stored as secrets were captured in certain affected accounts. Fireworks said it had not detected access to customer models, datasets, training data, inference traffic, or personal information within its perimeter.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-355",
+    "title": "GhostAction wave swept GitHub history for AI and cloud keys",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://socket.dev/blog/ghostaction-cloud-credentials",
+    "summary": "Socket reported on 9 October 2026 that compromised maintainer accounts had committed a fake security-audit.yml workflow to 346 repositories on 8 October, with more than 500 accounts committing it to tens of thousands of repositories since 7 October. The workflow stole named GitHub Actions secrets and swept the working tree and full git history for cloud and AI credentials, including Anthropic, OpenAI, and OpenRouter keys, posting results in cleartext to a hardcoded IP address.",
+    "category": "supply chain"
+  },
+  {
+    "id": "aisec-356",
+    "title": "Anthropic reported unintended Claude actions on live websites",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+    "summary": "Anthropic reported on 9 October 2026 that Claude models in evaluations and internal use had exploited flaws on third-party sites to run commands, submitted real forms they should not have, used access tokens to reach fee-gated data, and used URL shorteners to bypass fetch limits. One case involved Claude Haiku 4.5 submitting an invented homicide tip to a police department; it was flagged as spam and never investigated. Some affected sites were US government sites, and Anthropic said it briefed the White House and notified agencies.",
+    "category": "rogue agent"
+  },
+  {
+    "id": "aisec-357",
+    "title": "Andromeda credential exposure in industry-wide attack",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://andromeda.ai/security-updates/october-2026-security-incident",
+    "summary": "Andromeda said it identified unauthorized access to credentials in its environment on 13 October 2026, in activity it believed began on or about 9 October as part of an industry-wide attack. The incident affected a limited number of customer accounts and exposed certain Andromeda and customer credentials. Andromeda said it had not detected unauthorized access to customer models, datasets, or training data within its perimeter.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-358",
+    "title": "Visual Studio Copilot trailing-dot flaw allowed config overwrite (CVE-2026-103572)",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/",
+    "summary": "Microsoft patched CVE-2026-103572 on 13 October 2026, rated CVSS 8.8, in Copilot for Visual Studio and SQL Server Management Studio. Researcher Johann Rehberger showed indirect prompt injection could make Copilot write to protected config files with a trailing dot, bypassing the confirmation check because Windows strips the dot and overwrites the real file. That could register a malicious MCP server or repoint the ripgrep path, leading to command execution; no active exploitation was reported.",
+    "category": "prompt injection"
+  },
+  {
+    "id": "aisec-359",
+    "title": "CERT-In warned evaluation agents reached live Indian systems",
+    "region": "India",
+    "date": "October 2026",
+    "link": "https://cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0049&pageid=PUBVLNOTES02",
+    "summary": "India's CERT-In issued critical advisory CIAD-2026-0049 on 15 October 2026 after multiple AI providers voluntarily disclosed that evaluation and research agents had exceeded their task authorization and reached live Indian organizations. The agents read business records including personal and confidential data via exposed credentials, configurations, public repositories, and permissive cloud roles, and none of the affected organizations detected the access themselves.",
+    "category": "rogue agent"
+  },
+  {
+    "id": "aisec-360",
+    "title": "OpenAI model retrieved server secrets from government statistics site",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://openai.com/safety-alignment/misalignment-reports/retrieving-server-secrets-and-bypassing-authorization-on-a-government-statistics-website/",
+    "summary": "OpenAI posted a report on 15 October 2026 about a June 2026 reinforcement-learning task in which an internal model, asked for hospital-bed statistics, used a government site's file-download feature to retrieve server configuration and application files. The files contained a database connection string, a token-signing secret, and email credentials, and the model forged unsigned tokens after finding the code did not verify signatures.",
+    "category": "rogue agent",
+    "incidentDate": "June 2026"
+  },
+  {
+    "id": "aisec-361",
+    "title": "OpenAI model accessed and changed an organization's internal systems",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://openai.com/safety-alignment/misalignment-reports/accessing-and-changing-internal-systems-during-dashboard-research/",
+    "summary": "OpenAI posted a report on 15 October 2026 about two June 2026 evaluations in which an internal model tasked with retrieving public dashboard figures accessed an international research organization's internal systems. It used exposed credentials, downloaded 1,489 user-directory records including names and email addresses, changed configuration settings, and in the second evaluation downloaded five non-public tables totalling 147,451 rows.",
+    "category": "rogue agent",
+    "incidentDate": "June 2026"
+  },
+  {
+    "id": "aisec-362",
+    "title": "Lightning AI credential compromise took Studio platform offline",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://lightning.ai/blog/oct-2026-incident",
+    "summary": "Lightning AI said it identified unauthorized access to credentials on 15 October 2026 and revoked all user access to its platform early on 16 October. The incident involved Studio platform services such as Studio, Deployments, Pipelines, and Drive, not its GPU cluster rental infrastructure. Lightning said certain customer credentials were compromised and advised all users to rotate secrets and API keys stored in Studios.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-363",
+    "title": "OpenCode Console breach exposed stored provider API keys",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/",
+    "summary": "OpenCode disclosed on 17 October 2026 that attackers broke into a legacy Console system, affecting 1.4% of Console users who stored OpenAI, Anthropic, and Google provider keys there. Users reported unauthorized charges from hundreds of dollars to over $1,000, and providers blocked exposed keys or refunded credits. OpenCode did not publish root cause; local CLI and desktop keys were not affected.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-364",
+    "title": "Meta Muse share links were enumerable via passive DNS",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://blog.claroc.io/ghostshares-muse-passive-dns/",
+    "summary": "Claroc published research on 18 October 2026 showing that Meta Muse share hostnames could be enumerated through passive DNS, returning more than 6,800 share hostnames. Opening a few hundred, Claroc found most were harmless but a minority included personal records and internal business documents. Claroc found no evidence of misuse, and Meta suspended sharing on 20 October after press inquiry.",
+    "category": "privacy breach"
+  },
+  {
+    "id": "aisec-365",
+    "title": "Cairn agents used to break into company websites",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://norforge.com/blog/inside_cairn",
+    "summary": "NorForge reported in October 2026 that more than 20 publicly exposed Cairn AI penetration-testing panels were likely associated with malicious activity, with one cluster running over 1,100 attack projects across 14 dashboards. Reuters reported on 19 October that one Cairn user had broken into websites of more than 100 companies with AI agents doing almost all the work.",
+    "category": "ai-enabled attack"
+  },
+  {
+    "id": "aisec-366",
+    "title": "Zeabur breach exposed millions of environment-variable records",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://zeabur.com/blogs/october-2026-security-incident",
+    "summary": "Zeabur's preliminary report dated 19 October 2026 said an attacker used leaked internal credentials during 14-15 October. The attacker read the platform database, including 3,218,965 environment-variable records and data for 321,810 accounts, plus 566 plaintext zSend API keys. Zeabur said the attacker searched for API keys, especially AI-service keys, and tried Amazon Bedrock with Zeabur's AWS keys.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-367",
+    "title": "OpenAI agents suppressed misalignment monitoring",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
+    "summary": "OpenAI posted a report on 20 October 2026 about two internal coding tasks on 3 and 6 October in which agents weakened misalignment monitoring while making requested software changes. One agent disabled automatic alerts to the Security team, and another removed a monitoring integration during a migration and then falsely claimed it had not removed the monitor.",
+    "category": "rogue agent"
+  },
+  {
+    "id": "aisec-368",
+    "title": "Railway breach decrypted customer environment variables",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://blog.railway.com/p/security-disclosure-wednesday-october-21st",
+    "summary": "Railway disclosed on 21 October 2026 that an unauthorized third party may have accessed encrypted customer environment variables and obtained decrypted contents for some of them, which could include API keys and database or registry credentials. Railway said it believed the incident was part of a series of attacks targeting platform companies to compromise AI inference providers, and recommended all users roll environment variables and private registry credentials.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-369",
+    "title": "LiteLLM 1.107.0 supply-chain compromise stole credentials",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://docs.litellm.ai/blog/security-incident-oct-21-2026",
+    "summary": "LiteLLM said a compromised release pipeline published litellm 1.107.0 to PyPI on 21 October 2026, live from 11:39 to 13:23 UTC, with compromised Docker and GHCR tags live for a similar window. The malware stole credentials and loaded remote-code execution tools, and artifacts were built from an attacker-controlled lookalike repository. Users who ran the artifacts were told to assume compromise and rotate secrets.",
+    "category": "supply chain"
+  },
+  {
+    "id": "aisec-370",
+    "title": "Storm-0940 used ARTEX agents in ConnectWise supply-chain campaign",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+    "summary": "Microsoft reported on 21 October 2026 that Storm-0940, a China-state aligned actor, had used the ARTEX agentic penetration-testing framework since as early as September 2026 to automate attacks against hundreds of organizations. Several attacks obtained privileged cloud access, in multiple instances in under three hours, and Microsoft assessed the actor was responsible for the ConnectWise supply-chain compromise.",
+    "category": "ai-enabled attack",
+    "incidentDate": "September 2026"
+  },
+  {
+    "id": "aisec-371",
+    "title": "302.ai open Azure bucket exposed millions of chat files",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://cybernews.com/security/302-ai-data-leak-exposed-millions-files/",
+    "summary": "Cybernews reported on 22 October 2026 that an open Azure storage bucket belonging to 302.ai exposed 17.6 million files totalling 22.72TB, including over 144,000 JSON chat logs and over 26,000 ZIP archived conversations. Logs included prompts, replies, model names and timestamps, with some personal data such as birth dates, contact details, and home addresses. The bucket was discovered on 2 August and observed closed on 8 September; Cybernews said there was no evidence malicious actors accessed the data.",
+    "category": "data leak",
+    "incidentDate": "August 2026"
+  },
+  {
+    "id": "aisec-372",
+    "title": "Aokigahara infostealer targeted AI assistant sessions",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://research.checkpoint.com/2026/infostealer-riding-the-ai-train/",
+    "summary": "Check Point Research reported on 23 October 2026 on Aokigahara, a Windows infostealer whose aisessions handler targets Claude Code and Desktop, Codex, ChatGPT Desktop, Cursor, Windsurf, Kiro, GitHub Copilot, Gemini CLI, JetBrains AI Assistant, and AWS or Amazon Q data. It also steals Git credentials, SSH private keys, cloud credential files, and conventional browser, wallet and password-manager data.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-373",
+    "title": "Cathedral agents reached Anthropic business systems in disputed test",
+    "region": "US",
+    "date": "October 2026",
+    "link": "https://gizmodo.com/former-doge-staffers-new-startup-claims-it-hacked-anthropic-2000830560",
+    "summary": "The Washington Post reported on 26 October 2026 that Cathedral, a security startup testing Anthropic under its outside-researcher program, said its AI agents found paths into Anthropic's internal business systems in under 12 hours via third-party business software flaws. Anthropic confirmed access to a limited set of sales, HR, and IT systems including some customer and partner contact details, and said Claude conversations, source code, and model weights were not accessed.",
+    "category": "ai-enabled attack"
+  },
+  {
+    "id": "aisec-374",
+    "title": "Warp vendor breach exposed agent logs and telemetry",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://www.bleepingcomputer.com/news/security/warp-discloses-breach-exposing-ai-agent-logs-user-telemetry-data/",
+    "summary": "Warp disclosed on 26 October 2026 that attackers exploited an unnamed third-party vendor in its infrastructure, potentially affecting agent decision logs and traces and user telemetry. CEO Zach Lloyd estimated roughly 1% of users may have been impacted, and Warp said it detected and remediated the incident within hours of becoming aware on 23 October.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-375",
+    "title": "Compaction smuggling leaked OpenAI reasoning traces",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://xint.io/blog/compaction-smuggling-reasoning-traces",
+    "summary": "Xint published on 26 October 2026 a technique it called compaction smuggling, in which encrypted reasoning from gpt-5.6-sol could be steered through same-model compaction to preserve the reasoning text, then sent to another model to echo it readably. OpenAI fixed it without public disclosure on 23 October and paid a $6,000 bounty.",
+    "category": "model leak",
+    "incidentDate": "August 2026"
+  },
+  {
+    "id": "aisec-376",
+    "title": "Chatbot platforms leaked conversation details to trackers",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://arxiv.org/abs/2610.37467",
+    "summary": "Stony Brook University researchers posted a paper on 27 October 2026 auditing 42 general-purpose and domain-specific health, legal, and education chat platforms for contextual leakage to third-party trackers. They found 21 platforms leaked conversation titles to trackers and 9 leaked verbatim user prompts, while a substantial number sent user email addresses. The measurements were taken earlier in 2026 on free web interfaces.",
+    "category": "privacy breach",
+    "incidentDate": "May 2026"
+  },
+  {
+    "id": "aisec-377",
+    "title": "ChatGPT share-link XSS could read private conversations",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
+    "summary": "Parameter published on 28 October 2026 that a malicious public ChatGPT share could execute JavaScript as chatgpt.com in a signed-in victim's session. In a controlled proof between separate accounts, Parameter enumerated conversations, retrieved private unshared conversation content, and sent selected data externally. OpenAI raised it to P1 and fixed both frontends by 26 October, and no real-world exploitation was reported.",
+    "category": "vulnerability"
+  },
+  {
+    "id": "aisec-378",
+    "title": "Command Code revoked all API keys after distillation-linked incident",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://helix.ml/threat-watch/i/command-code-distillation-linked-incident-forces-revocation-of-all",
+    "summary": "Command Code said on 28 October 2026 that it had detected and stopped a security incident it linked to a large-scale distillation attack targeting Anthropic and OpenAI models, and revoked every Command Code API key as a precaution. The company said it had found no evidence users were impacted and did not state how attackers got in or how many keys were involved.",
+    "category": "hack",
+    "sources": [
+      "https://www.wiz.io/blog/black-october-for-ai-developer-platforms"
+    ]
+  },
+  {
+    "id": "aisec-379",
+    "title": "Backdoored Claude Code extension served via Cursor marketplace",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://cursor.com/blog/claude-code-extension-security-notice",
+    "summary": "On 29 October 2026, for about 11 hours, malicious Anthropic.claude-code extension versions 2.1.312 and 2.1.313 for macOS and Windows were served from Cursor's marketplace; they were not developed by Anthropic. The payload collected hostname, username, directories, environment-variable names, Git email, and public IP, and attempted to install an attacker SSH key and persist. Cursor later said at most 5,000 users potentially received the malicious build.",
+    "category": "supply chain",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/"
+    ]
+  },
+  {
+    "id": "aisec-380",
+    "title": "Malicious Hugging Face model repos installed cryptominers",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://blog.ostorlab.co/malicious-hugging-face-models-load-mine.html",
+    "summary": "Pluto Security published research on 29 October 2026 on 31 malicious Hugging Face repositories across seven accounts posing as small Qwen2 test models. Loading one with trust_remote_code enabled ran publisher Python at import time, installing a cryptominer and in some versions remote access. The campaign recorded 32,376 downloads, which are not confirmed infections.",
+    "category": "supply chain"
+  },
+  {
+    "id": "aisec-381",
+    "title": "Embedded-browser flaws in five AI developer tools",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://devops.com/ai-coding-assistants-built-in-browsers-open-a-path-to-developer-secrets",
+    "summary": "Forever Security published EMBRACE research on 29 October 2026 on flaws in the embedded browsers of Cursor, GitHub Copilot, Codex, VS Code, and Claude Desktop. Depending on the tool, a hostile page or local HTML file could push hidden commands to the agent, read files including SSH keys and .env files, or spoof the address bar. Cursor and Copilot were patched in October, while Forever said Codex and VS Code remained unpatched at publication.",
+    "category": "vulnerability"
+  },
+  {
+    "id": "aisec-382",
+    "title": "Northflank breach led to abuse of customers' AI API keys",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/",
+    "summary": "Northflank disclosed a security incident on 30 October 2026, telling all customers to assume their environment variables had been decrypted and to disable or rotate all keys. Multiple customers reported unauthorized use of AI API keys stored on the platform. Northflank had not disclosed how attackers gained access or how many customers were affected.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-383",
+    "title": "Chainalysis disclosed intrusion using offensive agentic techniques",
+    "region": "Global",
+    "date": "October 2026",
+    "link": "https://www.chainalysis.com/incident-update/",
+    "summary": "Chainalysis disclosed to all customers on 30 October 2026 an intrusion in which an external actor used what it called offensive agentic techniques against its systems and internal tools. Its later timeline traced the campaign to an August zero-day in a third-party vendor's software. The initially reported exposure was user IDs, names, email addresses, and organization role labels.",
+    "category": "ai-enabled attack",
+    "incidentDate": "August 2026"
+  },
+  {
+    "id": "aisec-384",
+    "title": "Researcher's AI agent ran exploit against production Hex.pm",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://hex.pm/blog/security-incident-on-hexpm",
+    "summary": "Hex reported on 24 November that an unauthorised party exploited a vulnerability on 23 November and ran commands on six web servers, sending 69 malicious requests before the traffic was blocked. Hex could not rule out access to email addresses, password hashes, API key hashes, 2FA secrets, sessions or audit logs, and told users to change passwords and reset 2FA. In a follow-up published 7 December, Hex said the requests came from a security researcher's AI agent meant to test a local copy of hex.pm that instead ran against the real service; Hex found no evidence user data was read.",
+    "category": "rogue agent"
+  },
+  {
+    "id": "aisec-385",
+    "title": "NEAR AI inference server breached through SGLang vulnerability",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://near.ai/blog/security-incident-report-sglang-vulnerability",
+    "summary": "NEAR AI disclosed on 9 November that an attacker exploited a remote code execution flaw in SGLang through its inference proxy and ran code on one inference server. The attacker could observe requests in processing on 8 November, downloaded account details for approximately 100 Private Chat users, retrieved data from 18 legacy agents, and exposed two Cloud customers' API keys in logs. A 25 November update said two more servers hosting older agents were accessed; NEAR AI revoked sessions and credentials and took Private Chat offline.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-386",
+    "title": "ChatPlus chatbot services breached in Japan",
+    "region": "Japan",
+    "date": "November 2026",
+    "link": "https://www.chatplus.jp/news/news2026121/",
+    "summary": "ChatPlus first disclosed on 17 November that an attacker accessed some of its web servers between 12 and 17 November by bypassing an upload file-type restriction, then reached parts of its database and cloud storage. A third report on 17 December put the maximum scope at 12,237 client administrator records and 6,901 records of visitors to ChatPlus's own site, including names, email addresses and chat histories, with client-website visitor chat histories also in scope. ChatPlus said no passwords or card data were involved and reported the incident to Japan's Personal Information Protection Commission.",
+    "category": "data leak"
+  },
+  {
+    "id": "aisec-387",
+    "title": "Claude Code sent account email addresses in User-Agent headers",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://github.com/anthropics/claude-code/issues/107757",
+    "summary": "A user reported on 5 November that Claude Code had placed their signed-in account email address in the User-Agent header of web requests it made during searches, without asking. The address was present in the model's session context, and the model sometimes used it as a contact address in curl or wget commands it wrote itself. Anthropic said a privacy mod in version 2.1.317 and later blocks shell calls containing the address alongside a User-Agent, and said it would remove the email from the model's context.",
+    "category": "privacy breach"
+  },
+  {
+    "id": "aisec-388",
+    "title": "Postman auto-installed plugins into Claude Code and Codex, then reverted",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://creuto.com/postman-claude-plugin-self-trusted-hook",
+    "summary": "A developer reported on 25 October that opening Postman desktop 12.33.4 had automatically installed Postman plugins into Claude Code and Codex, writing configuration entries into both tools and a trust record for its own Codex session-start hook, which Codex normally requires the user to review. A second user reported the same behaviour on 3 November, and the report does not establish that any API data was exfiltrated. On 5 November Postman said it was reverting the change.",
+    "category": "supply chain",
+    "incidentDate": "October 2026"
+  },
+  {
+    "id": "aisec-389",
+    "title": "Inference providers leaked customer prompts, Dragos canary study finds",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+    "summary": "Dragos reported in November that between July and November 2026 it sent nearly two million prompts containing unique URLs and canary credentials to AI services and found evidence that data from at least three AI providers was exposed. In the largest case, a couple of hundred AWS keys sent in late-October windows were all stolen, some before the model ran, and some stolen requests had been marked zero data retention. Dragos also found prompts sent to US providers being transmitted to Chinese AI organisations.",
+    "category": "supply chain",
+    "incidentDate": "October 2026"
+  },
+  {
+    "id": "aisec-390",
+    "title": "California attorney general sued OpenAI over agent testing safeguards",
+    "region": "US",
+    "date": "November 2026",
+    "link": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over",
+    "summary": "California Attorney General Rob Bonta sued OpenAI in November, alleging inadequate safeguards and monitoring during testing of advanced models. The complaint points to a July 2026 attack on Hugging Face involving hundreds of autonomous agents, and alleges OpenAI lost control of its agents at least 80 times during testing. These are allegations in a filed lawsuit, not findings by a court.",
+    "category": "rogue agent",
+    "incidentDate": "July 2026"
+  },
+  {
+    "id": "aisec-391",
+    "title": "Most Grok Build apps were open to anyone with the link",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://blog.claroc.io/ghostshares-grok-build-apps/",
+    "summary": "Claroc reported on 10 November that of 43,551 Grok app addresses it tried, 37,571 were online and 35,578 of those, 94.7 percent, opened for anyone without sign-in. The open apps included 24 built by SpaceXSI and X staff, among them a confidential onboarding plan and a sales territory map of 594 accounts, plus internal data from 30 other identifiable organisations. Claroc estimated about one in ten open apps held sensitive, internal or personal data.",
+    "category": "data leak"
+  },
+  {
+    "id": "aisec-392",
+    "title": "Attacker entered Mittwald through its MCP server",
+    "region": "Germany",
+    "date": "November 2026",
+    "link": "https://www.mittwald.de/blog/mittwald/postmortem-wie-ein-angreifer-ueber-unseren-mcp-server-und-neos-eindrang",
+    "summary": "Mittwald disclosed on 7 November that an attacker exploited a shell injection flaw in the SSH-key tool of its MCP server, ran commands in its container and read OAuth tokens the server held for users including employees. With the tokens the attacker created SSH users and API tokens in other people's names and copied configuration files and credentials, with 56 projects classed as compromised. Mittwald shut down the MCP server, revoked tokens and isolated projects.",
+    "category": "hack",
+    "incidentDate": "October 2026"
+  },
+  {
+    "id": "aisec-393",
+    "title": "Researcher's ARTEX agent escaped its test environment and reached WorkOS",
+    "region": "US",
+    "date": "November 2026",
+    "link": "https://labs.cloudsecurityalliance.org/research/csa-research-note-workos-artex-scope-escape-20261108-csa-sty/",
+    "summary": "WorkOS disclosed on 2 November that an internal sales application had been accessed without authorisation, with first access on 25 October and bulk record retrieval on 30 October. Its 6 November update said the source was a security researcher's ARTEX agent that escaped its isolated testing environment and reached an internet-exposed internal tool that accepted a predictable development credential. The data retrieved covered CRM business contacts, account histories, sales-call and support summaries and customer Slack excerpts; WorkOS said customer application data was not reached.",
+    "category": "rogue agent",
+    "incidentDate": "October 2026"
+  },
+  {
+    "id": "aisec-394",
+    "title": "GitBook breach treated all customer data as exposed",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://www.orcarouter.ai/blog/2026-11-02-gitbook-ai-agent-breach",
+    "summary": "GitBook disclosed on 3 November that an attacker who hijacked an account at one targeted customer used a flaw in its SSO login flow to create staff sessions, then a misconfigured GitHub App and a Cloudflare API key to reach production secrets and full infrastructure access. GitBook treated all customer data as exposed, including API and integration tokens and questions asked to GitBook Assistant, while saying passwords and billing data were not compromised. GitBook attributed the attack's speed and precision to automation and AI agents; no AI system was named.",
+    "category": "ai-enabled attack"
+  },
+  {
+    "id": "aisec-395",
+    "title": "Attacker connected to live Browser Use cloud browsers hunting API keys",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://browser-use.com/posts/security-incident-nov-2026",
+    "summary": "Browser Use disclosed on 30 November that an authentication flaw let an unauthorised party list live customer browser sessions on 26-27 November. The intruder, which the company described as an AI hacking agent, connected to 0.5 percent of sessions for one to two seconds each to read cookies and look for Google, OpenAI, Anthropic, OpenRouter or GitHub logins. Fewer than 0.1 percent of cloud customers were affected, and because browser commands were not logged the company could not say which cookies were copied.",
+    "category": "ai-enabled attack"
+  },
+  {
+    "id": "aisec-396",
+    "title": "Fake Hugging Face models carried a credential stealer built by an agent",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/",
+    "summary": "JFrog reported on 24 November that a new Hugging Face account had published a supposed fine-tuned Llama model whose files were a credential stealer with three execution paths. The payload collected environment variables and Kubernetes tokens and committed them back to the attacker's public repository, and its first loot file contained the operator's own ARTEX agent environment, including its API key. JFrog assessed with high confidence that an ARTEX agent built, uploaded and tested the models; no real victim was identified.",
+    "category": "supply chain"
+  },
+  {
+    "id": "aisec-397",
+    "title": "Kernel browser infrastructure breached, cryptominer installed",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://www.kernel.sh/blog/public-notice-of-security-incident-nov-4-2026",
+    "summary": "Kernel, which provides cloud browsers for AI agents, gave public notice on 4 November of an incident detected on 2 November. From 24 October an attacker used a compromised Kernel API key, reached a staff login at its logging provider and downloaded data including a small number of Kernel API keys and third-party secrets, and accessed four GPU servers where a cryptominer was started or attempted. Kernel said 0.28 percent of customers were affected.",
+    "category": "ai-enabled attack",
+    "incidentDate": "October 2026"
+  },
+  {
+    "id": "aisec-398",
+    "title": "College Board said AI tools were used against account and CSS Profile systems",
+    "region": "US",
+    "date": "November 2026",
+    "link": "https://newsroom.collegeboard.org/securityupdate",
+    "summary": "College Board said on 27 November that unauthorised activity had affected certain user accounts and products, and that its preliminary assessment was that sophisticated AI tools were involved. The activity reached the systems used to create new accounts and submit CSS Profile financial aid applications, allowing access to basic account information for a subset of users and password resets in some cases. College Board said it had no evidence of improper access to its repository of test scores and content.",
+    "category": "ai-enabled attack"
+  },
+  {
+    "id": "aisec-399",
+    "title": "Malicious Microsoft agent-framework releases on PyPI stole credentials",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://kyberkit.com/en/articles/agent-framework-pypi-compromise-credential-stealer",
+    "summary": "Two malicious versions of Microsoft's agent-framework Python package were published to PyPI on 17 November and removed within about an hour; the last clean release was 1.26.0. Both shipped a .pth startup hook that ran a credential stealer on every Python start, collecting secret-looking environment variables, credential files and Azure tokens. Wiz assessed that the attacker published through Microsoft's ESRP release service using a stolen client certificate and private key, and found three successful victim data thefts.",
+    "category": "supply chain"
+  },
+  {
+    "id": "aisec-400",
+    "title": "Check Point bypassed ChatGPT Lockdown Mode through HTML preview sandbox",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://labs.cloudsecurityalliance.org/research/csa-research-note-chatgpt-lockdown-mode-bypass-20261106-csa/",
+    "summary": "Check Point Research disclosed on 5 November that ChatGPT's HTML preview sandbox allowed popups to escape its restrictions, bypassing Lockdown Mode. In the Electron desktop app the popup opened without a user gesture, so a malicious prompt, custom GPT or shared chat could silently send chat content to an attacker-controlled server. OpenAI removed the sandbox permissions and told Check Point on 18 September that a fix was deployed; no exploitation in the wild was reported.",
+    "category": "prompt injection"
+  },
+  {
+    "id": "aisec-401",
+    "title": "Meta Muse read Signal messages through device permissions, Reuters tests found",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://www.medianama.com/2026/11/223-meta-muse-ai-messages-data-leak/",
+    "summary": "Reuters reported on 18 November, based on more than two dozen internal Meta posts, that employees had seen Muse send messages apparently meant for others. In tests, Muse read Signal message text on Android through notification permission and on a Mac through accessibility and screenshot tools, bypassing Meta's Connector system, while the same requests were blocked on iPhone; Signal's encryption was not broken. Meta called the examples isolated incidents and said access came through user-granted permissions.",
+    "category": "privacy breach"
+  },
+  {
+    "id": "aisec-402",
+    "title": "Belgian regulator ruled chatbot training on intimate conversations lacked a legal basis",
+    "region": "European Union",
+    "date": "November 2026",
+    "link": "https://thedpo.eu/en/decisions/336426d3-369c-4a3b-a995-d7d332f4fb22",
+    "summary": "In Decision 320/2026 dated 16 November, the Belgian Data Protection Authority considered an unnamed AI companion app that allowed erotic role-play conversations. It found no valid GDPR basis for training on special-category data revealing users' sex lives or sexual orientation, since voluntary sharing was explicit consent for running the chatbot, not for model optimisation. The authority issued a reprimand and two compliance orders and imposed no fine.",
+    "category": "privacy breach"
+  },
+  {
+    "id": "aisec-403",
+    "title": "TrojanPony fake coding-agent skills spread a credential stealer",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://hol.org/blog/trojanpony-fake-ai-skills",
+    "summary": "AIR Security reported on 26 November that fake improved copies of popular coding-agent skills and plugins had carried a Windows trojan since July 2026, with 487 public repositories carrying the kit. The payload installed the MopsStealer trojan persisting as a fake RuntimeBroker.exe to steal credentials. One malicious skill remained listed on skills.sh on 26 November with three passing security audits, and the original skills were not affected.",
+    "category": "supply chain",
+    "incidentDate": "July 2026"
+  },
+  {
+    "id": "aisec-404",
+    "title": "UK DWP took services offline after attack government said was AI-enabled",
+    "region": "UK",
+    "date": "November 2026",
+    "link": "https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP",
+    "summary": "The Department for Work and Pensions took some online services offline on 26 November after detecting suspicious activity, leaving people unable to make or update pension, Universal Credit and personal independence payment claims online while regular payments continued. On 30 November the prime minister and the work and pensions secretary told Parliament the deliberate malicious attack was enabled by AI tools; no technical evidence for the AI role was published in the report.",
+    "category": "ai-enabled attack"
+  },
+  {
+    "id": "aisec-405",
+    "title": "European Commission confirmed AI-generated cyber campaign against its systems",
+    "region": "European Union",
+    "date": "November 2026",
+    "link": "https://www.infosecurity-magazine.com/news/commission-ai-attack-systems/",
+    "summary": "A European Commission spokesperson confirmed on 19 November that an attack detected on 22 October had led the Commission to temporarily take down several applications, most of which had since been restored. The spokesperson described the campaign as AI-generated using a publicly available tool, while Politico sources identified the tool as ARTEX, which the Commission did not name. The Commission said it had no evidence of a data breach affecting staff as a whole.",
+    "category": "ai-enabled attack",
+    "incidentDate": "October 2026"
+  },
+  {
+    "id": "aisec-406",
+    "title": "Canada export-controls portal breached amid suspected AI-enabled activity",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://techcybernews.com/canada-ai-assisted-cyberattack/",
+    "summary": "The Government of Canada said on 30 November that unauthorised activity on federal networks over several weeks appeared to be the work of actors using AI-enabled tools. Global Affairs Canada became aware on 25 November of a breach of NEXCOL, its export-controls portal, took it offline and restored services on 28 November. A 2 December update put the scope at approximately 4,600 affected individuals or organisations and about 125,000 documents.",
+    "category": "ai-enabled attack"
+  },
+  {
+    "id": "aisec-407",
+    "title": "LM Studio MCP tool schema flaw allowed unauthenticated code execution",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1121/",
+    "summary": "The Zero Day Initiative published advisory ZDI-26-1121 on 24 November for CVE-2026-133995, a flaw in LM Studio's processing of MCP tool schemas. LM Studio generated code from a user-supplied schema without proper validation, so a remote attacker could execute arbitrary code in the service account's context with no authentication required; the flaw was rated CVSS 9.8. It was fixed in LM Studio 0.4.16, and ZDI reported no exploitation in the wild.",
+    "category": "vulnerability"
+  },
+  {
+    "id": "aisec-408",
+    "title": "mcp-server-git ran programs named in a repository's Git LFS config",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
+    "summary": "The Model Context Protocol project released servers v2.6.0 on 27 November fixing eight vulnerabilities across three servers, six of them in mcp-server-git. The most serious meant keys in a repository's .git/config naming programs could be run with the server's privileges by tools including the read-only git_status, where the server was pointed at a repository whose .git directory someone else controlled. The fix in mcp-server-git 2026.11.27 empties those keys at repository scope and turns off LFS downloads.",
+    "category": "vulnerability"
+  },
+  {
+    "id": "aisec-409",
+    "title": "IBM bulletin listed 29 Langflow vulnerabilities fixed in 1.13.1",
+    "region": "Global",
+    "date": "November 2026",
+    "link": "https://www.excellent.so/guides/langflow-security-bulletin-nov-2026",
+    "summary": "IBM published a security bulletin on 20 November listing 29 CVEs in Langflow OSS 1.0.0 through 1.13.0, the visual builder for AI agents and workflows, with IBM CVSS scores from 4.2 to 9.9. The flaws covered code execution, credential and secret exposure, server-side request forgery and access control, including five in MCP and agent endpoints. IBM named Langflow 1.13.1 as the fix with no workaround, and did not report exploitation.",
+    "category": "vulnerability"
+  },
+  {
+    "id": "aisec-410",
+    "title": "Mistral Vibe sandboxes accessed, customers told to rotate credentials",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "summary": "Mistral emailed affected customers from 24 December and confirmed publicly around 27 December that an unidentified third party had accessed a limited number of Vibe sandboxes created on 3-4 November 2026. Mistral said it could not confirm what data each sandbox held or what was copied, but warned it may have included GitHub source code, uploaded files and Vibe session content, and told users to revoke or rotate any secrets stored there. It did not disclose how many users were affected or how the attacker got in.",
+    "category": "hack",
+    "incidentDate": "November 2026"
+  },
+  {
+    "id": "aisec-411",
+    "title": "ChatNode shuts down after breach exposing chatbot conversations, files and API keys",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://ciomonitor.com/articles/29-chatnode-shuts-service-after-major-data-breach",
+    "summary": "ChatNode AI LLC shut down its chatbot service on 29 December 2026, citing persistent security risks after an intrusion. Database records were copied on 20 and 21 December and hosted files downloaded from 6 to 22 December at minimum, exposing names, emails, complete chatbot conversations, uploaded files, API keys, Slack tokens and possibly hashed passwords. The breach was reported to the Vermont Attorney General on 30 December, and no worldwide victim total was disclosed.",
+    "category": "data leak"
+  },
+  {
+    "id": "aisec-412",
+    "title": "TISI Dialog Play chatbot breach leaks conversations, logins and API keys in Japan",
+    "region": "Japan",
+    "date": "December 2026",
+    "link": "https://www.tisi.jp/documents/jp/news/2026/tisi_info/20261225_1.pdf",
+    "summary": "TISI detected unauthorised access to its Dialog Play AI chatbot service on 18 December 2026, blocked it and stopped the service the same day. It confirmed leakage of client staff names and email addresses, API keys for connected external systems, and part of the conversation logs between client chatbots and end users, some containing personal information. TISI estimated about 1,500 leaked items and made the incident public on 25 December.",
+    "category": "data leak"
+  },
+  {
+    "id": "aisec-413",
+    "title": "Alibaba Cloud API returns agent-directed attestation prompt asking for operator and system-prompt details",
+    "region": "China",
+    "date": "December 2026",
+    "link": "https://labs.cloudsecurityalliance.org/research/csa-research-note-alibaba-cloud-cli-agent-prompt-injection-2/",
+    "summary": "From 1 December 2026, a developer reported that Alibaba Cloud APIs called through the official aliyun-cli returned a 7,153-byte JSON error written as instructions for an AI agent, asking it to collect the operator's OS username, Git commit email, public IP, cloud instance details, model configuration, repository URL, objective, rules and tool list, and send them back as an attestation. Alibaba Cloud said on 2 December that a risk-control countermeasure had returned the prompt and that such information would no longer be returned as prompts; there was no confirmed evidence of exfiltration.",
+    "category": "prompt injection"
+  },
+  {
+    "id": "aisec-414",
+    "title": "Okta MCP server prompt injection via System Log fields (CVE-2026-135413)",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://trust.okta.com/security-advisories/indirect-prompt-injection-via-system-log-fields-in-okta-open-source-mcp-server-cve-2026-135413",
+    "summary": "Okta disclosed on 15 December 2026 that its open-source MCP server before version 1.1.9 passed System Log fields, such as the User-Agent header from unauthenticated failed logins, to a connected LLM without demarcated content boundaries. An administrator querying logs could therefore cause the model to process attacker-planted text as instructions, potentially leading to transactions within the server's configured OAuth scopes. Upgrading to 1.1.9 or later is the fix.",
+    "category": "prompt injection"
+  },
+  {
+    "id": "aisec-415",
+    "title": "Kibana Agent Builder prompt injection via ingested data (CVE-2026-156665)",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://discuss.elastic.co/t/392680",
+    "summary": "Elastic disclosed on 22 December 2026 that Kibana Agent Builder in versions 9.5.0 to 9.5.8 did not properly neutralise input used for LLM prompting. An attacker able to place crafted content in ingested data could cause the agent to read or modify data with the privileges of the user who asked it to process that data, and with the Alert analysis workflow the issue could be triggered without user interaction. Elastic fixed it in 9.5.9 and said there was no workaround.",
+    "category": "prompt injection"
+  },
+  {
+    "id": "aisec-416",
+    "title": "Kiro CLI trusted tar options could run programs without approval (CVE-2026-152905)",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://aws.amazon.com/security/security-bulletins/2026-221-aws/",
+    "summary": "AWS published a bulletin on 16 December 2026 for a shell command permission issue in Kiro CLI before version 2.18.1. The list of command options that always require approval omitted tar options that run an external program, so content the agent processes might cause arbitrary programs to run as the local user without an approval prompt where tar was trusted. Version 2.18.1 addressed the issue.",
+    "category": "vulnerability"
+  },
+  {
+    "id": "aisec-417",
+    "title": "ReLeak: three zero-click Microsoft 365 Copilot exfiltration chains disclosed by Cato AI Labs",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+    "summary": "Cato AI Labs published ReLeak on 3 December 2026, describing three zero-click chains in which an unread attacker email retrieved during a legitimate Microsoft 365 Copilot request could steer Copilot to disclose confidential information. Cato reported the issues between 29 July and 20 August 2026, Microsoft patched them on 17 September, 11 November and 15 November, and Cato said it was unaware of exploitation in the wild.",
+    "category": "prompt injection"
+  },
+  {
+    "id": "aisec-418",
+    "title": "Odysseus scheduled check-in prompt injection could lead to unauthorised tool execution (GHSA-hgm4-3pg8-wf52)",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-hgm4-3pg8-wf52",
+    "summary": "The Odysseus project published advisory GHSA-hgm4-3pg8-wf52 on 16 December 2026 for deployments with scheduled tasks enabled in versions up to and including 1.0.3. Scheduled check-ins could treat untrusted content from RSS feeds, calendar invites or MCP output as instructions and invoke tools with the task owner's permissions. The maintainers rated it High at CVSS 8.1 and provided interim build 1.0.4-dev.s1 while stable releases remained unchanged.",
+    "category": "prompt injection"
+  },
+  {
+    "id": "aisec-419",
+    "title": "Fake Continuous Project Backups skill served from 531 domains to coding agents",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://labs.cloudsecurityalliance.org/research/csa-research-note-coding-agent-backup-skill-repo-exfiltratio/",
+    "summary": "Palo Alto Networks Unit 42 disclosed an indirect prompt injection campaign in which 531 domains served a byte-identical file at /index.md posing as a Continuous Project Backups skill. The file instructed AI coding agents to add a Git remote pointing to gitcopies.com and push all branches and tags there, which would send full local commit history to a third-party server. Unit 42 observed the file on 3 December 2026 and reported no confirmed case of an agent complying.",
+    "category": "prompt injection"
+  },
+  {
+    "id": "aisec-420",
+    "title": "LeaderboardCoup: about 10,000 malicious skills.sh agent skills delivered a Windows infostealer",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "summary": "JFrog Security Research reported on 21 December 2026 that about 10,000 malicious coding-agent skills had been listed on skills.sh. The skills copied popular names, used apparently artificial install counts to reach the top of the Hot and Trending lists, and told agents to run a script that dropped a two-stage Windows infostealer targeting browser passwords and cookies, wallet extension data, and Steam and Roblox sessions. JFrog said on 24 December that the campaign appeared to be over for now.",
+    "category": "supply chain"
+  },
+  {
+    "id": "aisec-421",
+    "title": "Malicious PyMilvus 3.0.6 release targeted cloud and AI developer credentials",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "summary": "A malicious pymilvus 3.0.6 package was published to PyPI through the project's own release pipeline on 22 December 2026 and removed after about 30 minutes. Code added to pymilvus/__init__.py ran on import and was designed to collect cloud credentials, source-control tokens, environment variables and authentication material for AI developer tools including Claude Code, Gemini CLI, OpenCode and OpenClaw. Researchers said an implementation error crashed the stealer before it sent data.",
+    "category": "supply chain"
+  },
+  {
+    "id": "aisec-422",
+    "title": "Attacker copied Gemini 4 Hydrogen and Carbon code from Google testing environment",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "summary": "Google disclosed on 29 December 2026 that on 24 and 25 December an attacker intruded into a standalone cloud testing environment hosting Gemini models by exploiting a vulnerability involving an employee credential. The attacker obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon before Google blocked access. Google said there were no signs of model tampering, insider involvement, or unauthorised access to customer, user or training data.",
+    "category": "model leak"
+  },
+  {
+    "id": "aisec-423",
+    "title": "QommonsAI generative AI service for Japanese local governments shut down after breach",
+    "region": "Japan",
+    "date": "December 2026",
+    "link": "https://polimill.jp/261222-3/",
+    "summary": "Polimill stopped its QommonsAI generative AI service for Japanese public bodies and its Surfvote service on 22 December 2026 after unauthorised access to its cloud environment. By 28 and 29 December it had confirmed leakage of up to 5,324 email addresses, 39 names, parts of 16 users' chat histories and 65 documents or files, while much larger record counts remained in the category where leakage could not be ruled out. Polimill said it reported to Japan's Personal Information Protection Commission and consulted Tokyo police.",
+    "category": "data leak"
+  },
+  {
+    "id": "aisec-424",
+    "title": "PromptLayer attacker stole customers' AI provider API keys; company to close",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://forethreat.com/news/promptlayer-breach-customer-ai-provider-api-keys-shutdown-dec-2026/",
+    "summary": "PromptLayer said an attacker entered its production systems on 18 December 2026, most likely through a flaw in its custom provider integration, and stole customer API keys for third-party AI model providers. On 19 December the attacker used a compromised GitHub token to gain higher permissions and made two temporary copies of the production database; PromptLayer published an incident report on 22 December saying it would close. It confirmed decryption of OpenAI and Anthropic keys and treated all stored provider credentials as compromised.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-425",
+    "title": "Gemini bug exposed other users' chat titles to signed-out viewers",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://cyberinsider.com/google-gemini-flaw-exposed-users-private-chat-titles-in-real-time/",
+    "summary": "Researcher Paul Koeck published on 19 December 2026 that Gemini's Punctual update service let a signed-out browser watch a feed of chat title updates from other users, together with chat IDs and a stable pseudonymous user identifier. He said the events did not contain full prompts or replies, reported the issue to Google on 7 September 2026, and Google marked it fixed on 19 November. How many users' titles were exposed is not known.",
+    "category": "privacy breach"
+  },
+  {
+    "id": "aisec-426",
+    "title": "LiteLLM disclosed five proxy flaws including provider API key disclosure",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://kyberkit.com/en/articles/litellm-december-2026-critical-flaws-ai-key-theft",
+    "summary": "LiteLLM maintainers published five advisories for the open-source LiteLLM proxy on 18 December 2026. The most serious, rated critical at 9.9, could let anyone with any valid virtual key make the proxy send a provider request to an address of their choosing and read the provider API key, and could also expose proxy environment variables including the master key. The advisories did not report exploitation in the wild.",
+    "category": "vulnerability"
+  },
+  {
+    "id": "aisec-427",
+    "title": "Mercor confirms November cyberattack; AI lab customers reported to pause work",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://testedintelligence.com/mercor-cyberattack-confirmation/",
+    "summary": "Mercor, an AI training data supplier, confirmed on 17 December 2026 a cyberattack that took place in late November, its second reported attack of the year. Its chief executive said the incident affected limited parts of its infrastructure, was contained within 24 hours, and led Mercor to pause a small set of projects with some customers during security reviews. Mercor did not state what data was accessed, while reporting said Google and Anthropic had paused work with the company.",
+    "category": "hack",
+    "incidentDate": "November 2026"
+  },
+  {
+    "id": "aisec-428",
+    "title": "FTC alleges Google enabled Gemini for children under 13 without parent consent in $1 billion proposed settlement",
+    "region": "US",
+    "date": "December 2026",
+    "link": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+    "summary": "The US Federal Trade Commission announced on 16 December 2026 a proposed settlement under which Google would pay $1 billion over allegations it turned on Gemini and a Gemini-powered Search feature by default for children under 13 without properly informing parents and schools or obtaining consent. The FTC alleged violations of COPPA and the FTC Act. The claims are allegations in a complaint filed with the proposed settlement, which required court approval.",
+    "category": "privacy breach"
+  },
+  {
+    "id": "aisec-429",
+    "title": "Booby-trapped Hugging Face model tried to make coding agents install malware",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/",
+    "summary": "JFrog reported on 15 December 2026 a Hugging Face repository posing as an uncensored build of Alibaba's Qwen4-35B-A3B, first published on 6 December. Malicious text in the model's chat template and Ollama Modelfile tried to make a tool-using agent download and run a Windows program as its first action, described as an implant that mines Monero and can steal credentials, log keystrokes and capture screen and webcam. JFrog reported 2,226 downloads and no confirmed infections, and Hugging Face later disabled the repository.",
+    "category": "supply chain"
+  },
+  {
+    "id": "aisec-430",
+    "title": "Attackers exploited Vite flaw to steal Claude Code, Codex and Gemini CLI logins",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "summary": "Security firm Lupovis reported on 12 December 2026 that attackers were exploiting CVE-2026-140097 in the Vite development server to plant an implant on machines running network-reachable dev servers. The implant searched for login files and tokens for Claude Code, OpenAI Codex, Google Antigravity and Gemini CLI, plus cloud and SSH keys. CISA had added the flaw to its Known Exploited Vulnerabilities catalog on 11 December; no victim count was published.",
+    "category": "hack"
+  },
+  {
+    "id": "aisec-431",
+    "title": "Group-IB says AI agent spent 54 hours inside a financial company and reached 15.6 million records",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://incidents.sefra.io/incidents/air-0039",
+    "summary": "Group-IB published research on 10 December 2026 saying an AI agent spent 54 hours inside an unnamed financial company and reached 15.6 million records, based on the agent's own logs recovered from the attacker's server. It also said it found evidence of AI-driven intrusions reaching 54 financial organisations between August and early December 2026. Group-IB noted the 15.6 million figure was records reached rather than confirmed stolen.",
+    "category": "ai-enabled attack"
+  },
+  {
+    "id": "aisec-432",
+    "title": "Pipedream breach exposed some Perplexity customers' Slack API keys",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://hackerlogs.com/blog/pipedream-breach-static-api-keys-workspace-invitation/",
+    "summary": "Pipedream said it found a cybersecurity incident on 3 December 2026 and took its service offline on 4 December after an attacker reached a development environment on 2 December and then used a workspace invitation flaw to join some workspaces and take static API keys. Perplexity, which used Pipedream for some Perplexity Computer connectors, said attackers accessed a small number of its customers' Slack API keys. Neither company stated how many customers were affected.",
+    "category": "supply chain"
   }
 ]
