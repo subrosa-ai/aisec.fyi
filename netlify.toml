@@ -29,3 +29,44 @@
 # headers/image config.
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+# Security headers. Set here, not in next.config: `headers()` is ignored under
+# `output: "export"`, so this is the only place they can come from.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Two years, every subdomain. Deliberately no `preload`: the preload list
+    # is near-impossible to leave, so opt in separately if that is ever wanted.
+    Strict-Transport-Security = "max-age=63072000; includeSubDomains"
+    X-Content-Type-Options = "nosniff"
+    # Superseded by frame-ancestors below; kept for browsers that predate it.
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Cross-Origin-Opener-Policy = "same-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()"
+
+    # script-src needs 'unsafe-inline': Next inlines the page data as
+    # `self.__next_f.push(...)` scripts (plus the theme script in layout.tsx),
+    # a static export has no server to mint nonces, and that inline content
+    # changes with every data edit and Next upgrade, so hashes cannot be kept
+    # by hand. Everything else is pinned to the hosts the site actually uses:
+    #   Google Analytics: *.googletagmanager.com, *.google-analytics.com,
+    #                     *.analytics.google.com
+    #   PostHog:          us.i.posthog.com, us-assets.i.posthog.com
+    #                     (must match NEXT_PUBLIC_POSTHOG_HOST)
+    #   Kit newsletter:   app.kit.com (must match NEXT_PUBLIC_KIT_FORM_ACTION)
+    # Changing any of those env vars means changing this policy too, or the
+    # browser blocks the requests and the feature fails quietly.
+    Content-Security-Policy = """\
+      default-src 'self'; \
+      script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://us-assets.i.posthog.com; \
+      style-src 'self' 'unsafe-inline'; \
+      img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; \
+      font-src 'self'; \
+      connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://us.i.posthog.com https://us-assets.i.posthog.com https://app.kit.com; \
+      form-action 'self' https://app.kit.com; \
+      frame-ancestors 'none'; \
+      base-uri 'none'; \
+      object-src 'none'; \
+      upgrade-insecure-requests\
+      """
