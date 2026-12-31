@@ -3970,5 +3970,14 @@
     "link": "https://arstechnica.com/security/2024/01/ars-reader-reports-chatgpt-is-sending-him-conversations-from-unrelated-ai-users/",
     "summary": "An Ars Technica reader, Chase Whiteside, submitted seven screenshots of conversations that appeared in his ChatGPT history but were not his; two contained multiple username and password pairs for a support system used by employees of a pharmacy prescription-drug portal, along with the name of the app being troubleshooted and the store number where the problem occurred. OpenAI said it treated the episode as an account takeover consistent with credentials being contributed to a 'pool' of identities used to distribute free access, citing logins from Sri Lanka in the same timeframe as the conversations; Whiteside, who logs in from Brooklyn, doubted it, saying his nine-character password was used nowhere else except a Microsoft account. Ars concluded the explanation made the original suspicion of cross-user leakage unlikely, but noted ChatGPT then offered no two-factor authentication and no way to review recent login locations, protections standard on major platforms for years.",
     "category": "hack"
+  },
+  {
+    "id": "aisec-350",
+    "title": "Anthropic shipped undisclosed device-profiling scanner in Claude Desktop (Umber Finch)",
+    "region": "Global",
+    "date": "December 2026",
+    "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "summary": "From 15 to 27 December 2026 Anthropic ran an undisclosed device check, codenamed Umber Finch, inside Claude Desktop, reaching fewer than 10% of Free, Pro, Max and Ultra accounts. The module shipped as an encrypted file and only activated when Anthropic's server sent a decryption key and a list of checks after sign-in; Anthropic says it collected hashed device identifiers, hardware details, system and security settings, network and region settings, and whether the device was remotely accessed or employer-managed, and that it did not read chats, documents or typed input. The check was not announced in advance and had no user-facing switch; it came to light after LiteLoaderCC developers reverse-engineered the module and published a teardown on 26 December, showing the decrypted code could issue 153 system queries and build a 136-field report in an offline test. Anthropic confirmed the test on 27 December, saying it targeted account farms and resellers, switched it off, removed the code in version 20.3155.2, and said collected data is being deleted, while acknowledging the shipped code was broader than the test required.",
+    "category": "privacy breach"
   }
 ]
