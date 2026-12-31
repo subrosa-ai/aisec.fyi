@@ -1,0 +1,7 @@
+# Security contact for aisec.fyi (RFC 9116).
+# Reports go through GitHub private vulnerability reporting, which keeps them
+# private until a fix is out.
+Contact: https://github.com/subrosa-ai/aisec.fyi/security/advisories/new
+Expires: 2027-12-30T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://aisec.fyi/.well-known/security.txt
