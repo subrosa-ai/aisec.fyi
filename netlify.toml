@@ -1,3 +1,11 @@
+# Deploy Previews of PRs from forks build with the PR's own copy of this file,
+# so nothing in it can gate them: the contributor controls the build command
+# and any `ignore` check. The gate is in the Netlify dashboard instead, under
+# Project configuration > Developer settings > Continuous deployment >
+# Untrusted deploys policy, and should stay on "Require approval". Before
+# approving one, look at what it changes beyond src/data/updates.json: build
+# config, dependencies, scripts/ and src/ all run code during the build.
+
 [build]
   # Install with bun explicitly: Netlify's package-manager detection historically
   # keyed on the binary `bun.lockb`, and this project uses the plaintext `bun.lock`
