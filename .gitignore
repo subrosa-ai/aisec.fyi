@@ -12,6 +12,7 @@
 # next.js
 /.next/
 /out/
+/netlify-out/
 
 # production
 /build
