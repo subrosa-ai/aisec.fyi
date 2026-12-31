@@ -1,0 +1,13 @@
+# Netlify builds from a fresh clone, so leave out what .gitignore keeps out of
+# one: local builds, installed deps and .env files would all change the output.
+node_modules
+.next
+out
+netlify-out
+.env
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.s[a-z][a-z]
+**/.DS_Store
+**/*.pem
