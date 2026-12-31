@@ -107,7 +107,7 @@ The lockfile is plaintext by design — `saveTextLockfile = true` in
 binary `bun.lockb`.
 
 ## License
-Copyright (C) 2024-2026 Subrosa Software Pty Ltd
+Copyright (C) 2024-2027 Subrosa Software Pty Ltd
 
 This project is licensed under the **GNU Affero General Public License v3.0 or
 later** (AGPL-3.0-or-later) - see the [LICENSE](LICENSE.md) file for details.
