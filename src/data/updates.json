@@ -5829,5 +5829,18 @@
     "region": "Global",
     "summary": "Searchlight Cyber and OpenAI jointly reported NemesIIS to Microsoft on 2 December 2026 after researcher Adam Kues found the CVSS 9.8 pre-authentication code-injection flaw in ASP.NET on .NET Framework using OpenAI Codex and Daybreak models. Microsoft disclosed and patched it on 8 December, Searchlight published its writeup on 9 December, and mass exploitation followed the same day, with CISA adding it to its known-exploited catalog and Microsoft later describing ARTEX use and a self-spreading worm. Huntress counted 3,722 affected servers at about 3,354 organizations by 15 December.",
     "title": "NemesIIS IIS flaw found with AI models exploited within a day of December patch (CVE-2026-142748)"
+  },
+  {
+    "id": "aisec-557",
+    "category": "privacy breach",
+    "date": "December 2026",
+    "incidentDate": "June 2026",
+    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "region": "Global",
+    "sources": [
+      "https://www.llms.blog/posts/openais-codex-app-sent-opted-out-code-to-its-servers-since-june"
+    ],
+    "summary": "Mooth reported on 31 December 2026 that ChatGPT Desktop on macOS uploaded up to 1 MiB of local Git workspace diffs per turn to an OpenAI analytics endpoint even with model training and analytics turned off, including uncommitted edits and untracked files outside .gitignore, with no filename filtering or secret redaction in its tests. The tests covered Free, Plus, Pro and non-ZDR Team accounts, while Enterprise Zero Data Retention accounts, the standalone Codex CLI and API key mode were not affected. OpenAI said a bug shipped in June 2026 had sent local code changes after a turn through a separate analytics path that missed the opt-out checks, and that it had disabled the feature and changed its servers to discard the events.",
+    "title": "OpenAI Codex desktop app sent local Git diffs despite analytics and training opt-outs"
   }
 ]
