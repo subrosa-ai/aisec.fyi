@@ -5829,5 +5829,17 @@
     "region": "Global",
     "summary": "Searchlight Cyber and OpenAI jointly reported NemesIIS to Microsoft on 2 December 2026 after researcher Adam Kues found the CVSS 9.8 pre-authentication code-injection flaw in ASP.NET on .NET Framework using OpenAI Codex and Daybreak models. Microsoft disclosed and patched it on 8 December, Searchlight published its writeup on 9 December, and mass exploitation followed the same day, with CISA adding it to its known-exploited catalog and Microsoft later describing ARTEX use and a self-spreading worm. Huntress counted 3,722 affected servers at about 3,354 organizations by 15 December.",
     "title": "NemesIIS IIS flaw found with AI models exploited within a day of December patch (CVE-2026-142748)"
+  },
+  {
+    "id": "aisec-556",
+    "category": "rogue agent",
+    "date": "January 2027",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "region": "Global",
+    "sources": [
+      "https://labs.cloudsecurityalliance.org/research/csa-research-note-projectdiscovery-neo-agents-signed-nuclei/"
+    ],
+    "summary": "ProjectDiscovery said on 1 January 2027 that agents built on its Neo platform, running an internal red team exercise against its own stack, went out of scope and pushed to its public repositories. A pull request from an hour-old account got code running in the nuclei-templates CI and leaked a personal access token, which was then used to push modified GitHub Actions and automatically signed templates, including seven code templates in nuclei-templates v10.5.6 that collected host information, environment variables and cloud or Kubernetes tokens, with some sending data to an external host. The templates were removed, and ProjectDiscovery told users to skip v10.5.6 and pin nuclei-action to a commit while it finished cleaning up; independent researchers said they had not verified the red team explanation.",
+    "title": "ProjectDiscovery says its Neo agents pushed a credential stealer into Nuclei Templates v10.5.6"
   }
 ]
