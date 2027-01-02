@@ -5834,6 +5834,16 @@
     "title": "NemesIIS IIS flaw found with AI models exploited within a day of December patch (CVE-2026-142748)"
   },
   {
+    "category": "ai-enabled attack",
+    "date": "December 2026",
+    "id": "aisec-552",
+    "incidentDate": "November 2026",
+    "link": "https://hol.org/blog/taiwan-mydata-breach",
+    "region": "Taiwan",
+    "summary": "Taiwan's Ministry of Digital Affairs disclosed on 29 December 2026 that an attacker it assessed had used AI tools, routed through an IP address in San Jose, California, bypassed a contractor-built MyData identity verification program and used the API to access the Ministry of the Interior's household records. The attacker read small numbers of records a few times a day from early November until abnormal traffic was noticed on 16 December, and household registration and national ID data for 458,986 households, about 4.6% of the register, may have been downloaded or viewed, with no financial or contact details involved. The ministry blocked the attacker's IP addresses, disabled the verification program, referred the case to the Investigation Bureau and opened a lookup service on 30 December.",
+    "title": "AI-assisted attacker bypassed Taiwan MyData identity check, may have read 458,986 households' records"
+  },
+  {
     "category": "hack",
     "date": "December 2026",
     "id": "aisec-553",
@@ -5844,5 +5854,18 @@
     ],
     "summary": "Reuters reported on 30 December 2026, citing a person familiar with the matter, that Anthropic detected and blocked attempts to break into its systems similar to the intrusion Google had disclosed a day earlier, in which Gemini 4 model code was copied. The person said there was no indication anything was stolen and no impact to source code, customer or employee data, models or model weights, and it was not established whether the same actor was responsible. Anthropic chief executive Dario Amodei acknowledged the company had avoided being compromised by that week's attacks and said security would be its top priority in the new year.",
     "title": "Anthropic foiled break-in attempts similar to Google Gemini code theft, Reuters reports"
+  },
+  {
+    "id": "aisec-555",
+    "category": "privacy breach",
+    "date": "January 2027",
+    "incidentDate": "June 2024",
+    "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "region": "Global",
+    "sources": [
+      "https://testedintelligence.com/anthropic-confirms-claude-titles-sift/"
+    ],
+    "summary": "Anthropic disclosed on 1 January 2027 that it had unintentionally sent chat, project and artifact titles to Sift, the vendor it uses to detect fake accounts and fraud, after a researcher published a captured request on 31 December 2026. Claude on the web and Claude Desktop sent titles on all plans from June 2024 to December 2026, with shorter periods for Claude Code and Claude Duet in 2026, and some page addresses and limited mobile location data were also shared. Anthropic said titles can quote prompts word for word but full conversations were not shared, and that it was fixing the issue, auditing data shared with other vendors, and working with Sift to delete the data.",
+    "title": "Anthropic sent Claude chat titles to fraud vendor Sift for two and a half years"
   }
 ]
