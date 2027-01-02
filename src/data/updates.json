@@ -5829,5 +5829,18 @@
     "region": "Global",
     "summary": "Searchlight Cyber and OpenAI jointly reported NemesIIS to Microsoft on 2 December 2026 after researcher Adam Kues found the CVSS 9.8 pre-authentication code-injection flaw in ASP.NET on .NET Framework using OpenAI Codex and Daybreak models. Microsoft disclosed and patched it on 8 December, Searchlight published its writeup on 9 December, and mass exploitation followed the same day, with CISA adding it to its known-exploited catalog and Microsoft later describing ARTEX use and a self-spreading worm. Huntress counted 3,722 affected servers at about 3,354 organizations by 15 December.",
     "title": "NemesIIS IIS flaw found with AI models exploited within a day of December patch (CVE-2026-142748)"
+  },
+  {
+    "id": "aisec-555",
+    "category": "privacy breach",
+    "date": "January 2027",
+    "incidentDate": "June 2024",
+    "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "region": "Global",
+    "sources": [
+      "https://testedintelligence.com/anthropic-confirms-claude-titles-sift/"
+    ],
+    "summary": "Anthropic disclosed on 1 January 2027 that it had unintentionally sent chat, project and artifact titles to Sift, the vendor it uses to detect fake accounts and fraud, after a researcher published a captured request on 31 December 2026. Claude on the web and Claude Desktop sent titles on all plans from June 2024 to December 2026, with shorter periods for Claude Code and Claude Duet in 2026, and some page addresses and limited mobile location data were also shared. Anthropic said titles can quote prompts word for word but full conversations were not shared, and that it was fixing the issue, auditing data shared with other vendors, and working with Sift to delete the data.",
+    "title": "Anthropic sent Claude chat titles to fraud vendor Sift for two and a half years"
   }
 ]
