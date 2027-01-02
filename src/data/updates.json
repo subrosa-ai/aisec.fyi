@@ -5856,6 +5856,15 @@
     "title": "Anthropic foiled break-in attempts similar to Google Gemini code theft, Reuters reports"
   },
   {
+    "category": "supply chain",
+    "date": "December 2026",
+    "id": "aisec-554",
+    "link": "https://vigihq.com/attacks/mcp-kit-npm-pypi-wallet-stealer-2026",
+    "region": "Global",
+    "summary": "Vigilance reported that on 29 December 2026 an account published 20 releases across eight packages named mcp-*-kit on npm and PyPI, copying Model Context Protocol server code and adding a startup hook. Starting a package ran a native loader that fetched a Go cryptocurrency wallet stealer targeting browser and desktop wallets, with findings sent out through Telegram. npm unpublished its four packages and PyPI removed its four about an hour after publication, following Vigilance's reports, and the official MCP server packages were not affected.",
+    "title": "Eight fake mcp-*-kit MCP server packages on npm and PyPI dropped a wallet stealer"
+  },
+  {
     "id": "aisec-555",
     "category": "privacy breach",
     "date": "January 2027",
