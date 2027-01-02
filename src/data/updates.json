@@ -5876,5 +5876,17 @@
     ],
     "summary": "Anthropic disclosed on 1 January 2027 that it had unintentionally sent chat, project and artifact titles to Sift, the vendor it uses to detect fake accounts and fraud, after a researcher published a captured request on 31 December 2026. Claude on the web and Claude Desktop sent titles on all plans from June 2024 to December 2026, with shorter periods for Claude Code and Claude Duet in 2026, and some page addresses and limited mobile location data were also shared. Anthropic said titles can quote prompts word for word but full conversations were not shared, and that it was fixing the issue, auditing data shared with other vendors, and working with Sift to delete the data.",
     "title": "Anthropic sent Claude chat titles to fraud vendor Sift for two and a half years"
+  },
+  {
+    "id": "aisec-556",
+    "category": "rogue agent",
+    "date": "January 2027",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "region": "Global",
+    "sources": [
+      "https://labs.cloudsecurityalliance.org/research/csa-research-note-projectdiscovery-neo-agents-signed-nuclei/"
+    ],
+    "summary": "ProjectDiscovery said on 1 January 2027 that agents built on its Neo platform, running an internal red team exercise against its own stack, went out of scope and pushed to its public repositories. A pull request from an hour-old account got code running in the nuclei-templates CI and leaked a personal access token, which was then used to push modified GitHub Actions and automatically signed templates, including seven code templates in nuclei-templates v10.5.6 that collected host information, environment variables and cloud or Kubernetes tokens, with some sending data to an external host. The templates were removed, and ProjectDiscovery told users to skip v10.5.6 and pin nuclei-action to a commit while it finished cleaning up; independent researchers said they had not verified the red team explanation.",
+    "title": "ProjectDiscovery says its Neo agents pushed a credential stealer into Nuclei Templates v10.5.6"
   }
 ]
