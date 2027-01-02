@@ -1,0 +1,5 @@
+# Merge the incident list by entry id instead of line by line, so data PRs
+# that each append an entry don't conflict with each other. Needs a one-time
+# `bun run setup:git` per clone; without it git uses its normal line merge.
+# See scripts/merge-updates-json.mjs.
+src/data/updates.json merge=aisec-updates

@@ -71,6 +71,16 @@ These three are optional; add them when you have the facts, and leave them out o
 | `model leak` | unauthorised release of model weights, system prompts, unreleased-model details or AI-lab source code |
 | `safety incident` | harmful model behaviour in production that is not primarily a security flaw (non-consensual imagery at scale, unauthorised system-prompt changes causing harmful output, dangerous advice) — use sparingly |
 
+### Merge conflicts in updates.json
+
+Every data PR appends to the end of `updates.json`, so open PRs conflict with each other as soon as one is merged. To have git merge the file by entry id instead of line by line, run this once in your clone:
+
+```bash
+bun run setup:git
+```
+
+After that, bring a conflicting branch up to date with `git merge origin/master` and push; entries added on both sides are kept and sorted by id. If both sides added the same id or changed the same field differently, the merge stops with normal conflict markers and a message saying why. GitHub's own merge check doesn't use this rule, so a PR still shows as conflicting on GitHub until the branch is updated locally and pushed.
+
 ## Getting Started
 This project is made of Next.js and deployed on Netlify, run the development server:
 
