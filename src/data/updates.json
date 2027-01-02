@@ -4649,7 +4649,10 @@
     "date": "December 2026",
     "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "summary": "Google disclosed on 29 December 2026 that on 24 and 25 December an attacker intruded into a standalone cloud testing environment hosting Gemini models by exploiting a vulnerability involving an employee credential. The attacker obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon before Google blocked access. Google said there were no signs of model tampering, insider involvement, or unauthorised access to customer, user or training data.",
-    "category": "model leak"
+    "category": "model leak",
+    "related": [
+      "aisec-553"
+    ]
   },
   {
     "id": "aisec-423",
@@ -5829,6 +5832,50 @@
     "region": "Global",
     "summary": "Searchlight Cyber and OpenAI jointly reported NemesIIS to Microsoft on 2 December 2026 after researcher Adam Kues found the CVSS 9.8 pre-authentication code-injection flaw in ASP.NET on .NET Framework using OpenAI Codex and Daybreak models. Microsoft disclosed and patched it on 8 December, Searchlight published its writeup on 9 December, and mass exploitation followed the same day, with CISA adding it to its known-exploited catalog and Microsoft later describing ARTEX use and a self-spreading worm. Huntress counted 3,722 affected servers at about 3,354 organizations by 15 December.",
     "title": "NemesIIS IIS flaw found with AI models exploited within a day of December patch (CVE-2026-142748)"
+  },
+  {
+    "category": "ai-enabled attack",
+    "date": "December 2026",
+    "id": "aisec-552",
+    "incidentDate": "November 2026",
+    "link": "https://hol.org/blog/taiwan-mydata-breach",
+    "region": "Taiwan",
+    "summary": "Taiwan's Ministry of Digital Affairs disclosed on 29 December 2026 that an attacker it assessed had used AI tools, routed through an IP address in San Jose, California, bypassed a contractor-built MyData identity verification program and used the API to access the Ministry of the Interior's household records. The attacker read small numbers of records a few times a day from early November until abnormal traffic was noticed on 16 December, and household registration and national ID data for 458,986 households, about 4.6% of the register, may have been downloaded or viewed, with no financial or contact details involved. The ministry blocked the attacker's IP addresses, disabled the verification program, referred the case to the Investigation Bureau and opened a lookup service on 30 December.",
+    "title": "AI-assisted attacker bypassed Taiwan MyData identity check, may have read 458,986 households' records"
+  },
+  {
+    "category": "hack",
+    "date": "December 2026",
+    "id": "aisec-553",
+    "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "region": "Global",
+    "related": [
+      "aisec-422"
+    ],
+    "summary": "Reuters reported on 30 December 2026, citing a person familiar with the matter, that Anthropic detected and blocked attempts to break into its systems similar to the intrusion Google had disclosed a day earlier, in which Gemini 4 model code was copied. The person said there was no indication anything was stolen and no impact to source code, customer or employee data, models or model weights, and it was not established whether the same actor was responsible. Anthropic chief executive Dario Amodei acknowledged the company had avoided being compromised by that week's attacks and said security would be its top priority in the new year.",
+    "title": "Anthropic foiled break-in attempts similar to Google Gemini code theft, Reuters reports"
+  },
+  {
+    "category": "supply chain",
+    "date": "December 2026",
+    "id": "aisec-554",
+    "link": "https://vigihq.com/attacks/mcp-kit-npm-pypi-wallet-stealer-2026",
+    "region": "Global",
+    "summary": "Vigilance reported that on 29 December 2026 an account published 20 releases across eight packages named mcp-*-kit on npm and PyPI, copying Model Context Protocol server code and adding a startup hook. Starting a package ran a native loader that fetched a Go cryptocurrency wallet stealer targeting browser and desktop wallets, with findings sent out through Telegram. npm unpublished its four packages and PyPI removed its four about an hour after publication, following Vigilance's reports, and the official MCP server packages were not affected.",
+    "title": "Eight fake mcp-*-kit MCP server packages on npm and PyPI dropped a wallet stealer"
+  },
+  {
+    "id": "aisec-555",
+    "category": "privacy breach",
+    "date": "January 2027",
+    "incidentDate": "June 2024",
+    "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "region": "Global",
+    "sources": [
+      "https://testedintelligence.com/anthropic-confirms-claude-titles-sift/"
+    ],
+    "summary": "Anthropic disclosed on 1 January 2027 that it had unintentionally sent chat, project and artifact titles to Sift, the vendor it uses to detect fake accounts and fraud, after a researcher published a captured request on 31 December 2026. Claude on the web and Claude Desktop sent titles on all plans from June 2024 to December 2026, with shorter periods for Claude Code and Claude Duet in 2026, and some page addresses and limited mobile location data were also shared. Anthropic said titles can quote prompts word for word but full conversations were not shared, and that it was fixing the issue, auditing data shared with other vendors, and working with Sift to delete the data.",
+    "title": "Anthropic sent Claude chat titles to fraud vendor Sift for two and a half years"
   },
   {
     "id": "aisec-556",
